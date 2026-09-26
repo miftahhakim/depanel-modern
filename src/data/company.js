@@ -15,10 +15,8 @@ export const company = {
   contact: {
     address:
       "JL. Raya Cileungsi - Jonggol Km. 7, Kp. Gandoang Rt. 003/010, Ds. Gandoang Kec. Cileungsi, Kab. Bogor 16820",
-    phone: "+62 21 823 2836",
-    whatsapp1: "0811 1755 002",
-    whatsapp2: "0813 8744 5500",
-    email: "info.depanel@gmail.com",
+    whatsapp: "08132010896",
+    email: "office.depanel@gmail.com",
   },
 
   socialMedia: [
