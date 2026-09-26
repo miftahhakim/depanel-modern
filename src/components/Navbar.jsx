@@ -17,7 +17,7 @@ const navLinks = [
 ];
 
 // Konversi nomor ke format wa.me (0811... -> 62811...)
-const waNumber = company.contact.whatsapp1
+const waNumber = String(company.contact?.whatsapp || "08132010895")
   .replace(/\D/g, "")
   .replace(/^0/, "62");
 

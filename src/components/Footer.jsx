@@ -8,7 +8,7 @@ export default function Footer() {
     <footer className="footer">
       <div className="container">
         <div className="footer-grid">
-          {/* Kolom brand */}
+          {/* Brand */}
           <div>
             <div className="footer-brand">
               <span className="brand-mark">D</span>
@@ -33,7 +33,7 @@ export default function Footer() {
             </div>
           </div>
 
-          {/* Kolom navigasi */}
+          {/* Navigasi */}
           <div>
             <h5 className="footer-title">Navigasi</h5>
             <Link className="footer-link" to="/profil">
@@ -59,7 +59,7 @@ export default function Footer() {
             </Link>
           </div>
 
-          {/* Kolom produk */}
+          {/* Produk */}
           <div>
             <h5 className="footer-title">Produk</h5>
             <Link className="footer-link" to="/produk/depanel-dinding-50">
@@ -79,14 +79,14 @@ export default function Footer() {
             </Link>
           </div>
 
-          {/* Kolom kontak */}
+          {/* Kontak */}
           <div>
             <h5 className="footer-title">Kontak</h5>
             <p className="footer-contact">
               <i className="bi bi-geo-alt"></i> {company.contact.address}
             </p>
             <p className="footer-contact">
-              <i className="bi bi-telephone"></i> {company.contact.phone}
+              <i className="bi bi-whatsapp"></i> {company.contact.whatsapp}
             </p>
             <p className="footer-contact">
               <i className="bi bi-envelope"></i> {company.contact.email}

@@ -1,8 +1,3 @@
-// ============================================
-// DATA PERUSAHAAN DEPANEL
-// Sumber: depanel.co.id (website existing)
-// ============================================
-
 export const company = {
   name: "DEPANEL",
   fullName: "PT Mandiri Panel Nusantara",
@@ -15,8 +10,8 @@ export const company = {
   contact: {
     address:
       "JL. Raya Cileungsi - Jonggol Km. 7, Kp. Gandoang Rt. 003/010, Ds. Gandoang Kec. Cileungsi, Kab. Bogor 16820",
-    whatsapp: "08132010896",
-    email: "office.depanel@gmail.com",
+    whatsapp: "0813 2010 895", // 👈 GANTI: satu-satunya nomor WA (pakai tanda kutip)
+    email: "office.depanel@gmail.com", // 👈 GANTI: email kamu
   },
 
   socialMedia: [

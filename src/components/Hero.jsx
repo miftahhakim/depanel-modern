@@ -1,7 +1,7 @@
 import { Link } from "react-router-dom";
 import { company } from "../data/company";
 
-const waNumber = company.contact.whatsapp1
+const waNumber = String(company.contact?.whatsapp || "08132010895")
   .replace(/\D/g, "")
   .replace(/^0/, "62");
 
