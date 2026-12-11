@@ -3,7 +3,7 @@ import { useEffect } from "react";
 
 import Navbar from "./components/Navbar";
 import Footer from "./components/Footer";
-
+import WhatsAppButton from "./components/WhatsAppButton";
 import Home from "./pages/Home";
 import Profile from "./pages/Profile";
 import Products from "./pages/Products";
@@ -43,6 +43,7 @@ function App() {
         <Route path="/kontak" element={<Contact />} />
       </Routes>
       <Footer />
+      <WhatsAppButton />
     </BrowserRouter>
   );
 }
