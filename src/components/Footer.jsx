@@ -11,8 +11,12 @@ export default function Footer() {
           {/* Brand */}
           <div>
             <div className="footer-brand">
-              <span className="brand-mark">D</span>
-              <span className="brand-text light">DEPANEL</span>
+              <span className="footer-logo-chip">
+                <img
+                  src="/images/logo depanel.jpg"
+                  alt="DEPANEL - PT Mandiri Panel Nusantara"
+                />
+              </span>
             </div>
             <p className="footer-desc">
               Precast beton ringan untuk dinding dan dak lantai.{" "}

@@ -6,9 +6,9 @@
 /* ---------- CSS VARIABLES (Design Tokens) ---------- */
 :root {
   /* Brand colors - PERTAHANKAN dari website asli */
-  --color-primary: #e8552f; /* Orange-red khas DEPANEL */
-  --color-primary-dark: #c73e1d; /* Lebih gelap untuk hover */
-  --color-primary-light: #f5efe9; /* Tint sangat tipis */
+  --color-primary: #1440e0; /* biru royal khas logo DEPANEL */
+  --color-primary-dark: #0e2fa8; /* biru gelap untuk hover */
+  --color-primary-light: #e6f6fc; /* cyan sangat muda untuk background ikon */
 
   /* Neutral colors */
   --color-dark: #1f2429; /* Dark grey (bukan full hitam) */
@@ -1404,4 +1404,69 @@ img {
   .price-notes ul {
     grid-template-columns: 1fr;
   }
+}
+/* ========== SKINLESS CARDS ========== */
+.skinless-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+.skinless-card {
+  background: #fff;
+  border: 1px solid var(--color-grey-100);
+  border-radius: var(--radius-md);
+  padding: 24px;
+  transition: var(--transition);
+}
+.skinless-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-md);
+}
+.skinless-name {
+  font-size: 16px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+.skinless-spec {
+  font-size: 13.5px;
+  color: var(--color-grey-500);
+  margin-bottom: 4px;
+}
+.skinless-price {
+  font-family: var(--font-heading);
+  font-weight: 700;
+  color: var(--color-primary);
+  font-size: 15px;
+  margin: 12px 0 0;
+}
+
+@media (max-width: 991px) {
+  .skinless-grid {
+    grid-template-columns: 1fr;
+  }
+}
+/* ========== LOGO RESMI ========== */
+.navbar-logo {
+  height: 46px;
+  width: auto;
+  display: block;
+  transition: var(--transition);
+}
+.navbar-depanel.is-scrolled .navbar-logo {
+  height: 38px;
+}
+.mobile-logo {
+  height: 34px;
+  width: auto;
+}
+.footer-logo-chip {
+  background: #fff;
+  padding: 8px 12px;
+  border-radius: 6px;
+  display: inline-flex;
+}
+.footer-logo-chip img {
+  height: 42px;
+  width: auto;
+  display: block;
 }

@@ -44,9 +44,16 @@ export default function Navbar() {
         <div className="container">
           <div className="navbar-inner">
             {/* Logo */}
-            <Link to="/" className="navbar-brand-custom">
-              <span className="brand-mark">D</span>
-              <span className="brand-text">DEPANEL</span>
+            <Link
+              to="/"
+              className="navbar-brand-custom"
+              aria-label="DEPANEL - Beranda"
+            >
+              <img
+                src="/images/logo depanel.jpg"
+                alt="DEPANEL - PT Mandiri Panel Nusantara"
+                className="navbar-logo"
+              />
             </Link>
 
             {/* Menu desktop */}
@@ -98,7 +105,11 @@ export default function Navbar() {
       {/* Drawer menu mobile */}
       <aside className={`mobile-menu ${open ? "open" : ""}`}>
         <div className="mobile-menu-header">
-          <span className="brand-mark">D</span>
+          <img
+            src="/images/logo depanel.jpg"
+            alt="DEPANEL"
+            className="mobile-logo"
+          />
           <button
             className="mobile-close"
             onClick={() => setOpen(false)}
